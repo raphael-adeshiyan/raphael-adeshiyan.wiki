@@ -1,4 +1,3 @@
-# 📖 Setting up Ubuntu Server and CentOS Server on Hyper-V
 
 ## 🏷️ Documentation Details
 **Name:** Raphael Adeshiyan  
